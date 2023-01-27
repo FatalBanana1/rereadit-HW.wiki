@@ -1,4 +1,4 @@
-Welcome to the Groupup wiki!
+Welcome to the Rereadit wiki!
 
 1-Feature document outlining 2 features.
 

@@ -10,11 +10,15 @@ Feature document outlining Rereadit features. (**Completed)
 * GET: Get All Subreadits
 * Route: /api/sub
 
-3. Update:
+3. Read: 
+* GET: Get Subreadit Details
+* Route: /api/sub/:subId
+
+4. Update:
 * PUT: Edit a Subreadit
 * Route: /api/sub/:subId
 
-4. Delete:
+5. Delete:
 * DELETE: Delete a Subreadit
 * Route: /api/sub/:subId
 
@@ -23,39 +27,39 @@ Feature document outlining Rereadit features. (**Completed)
 
 1. Create:
 * POST: Create a Post
-* Route: /api/sub/:subId/posts
+* Route: /api/posts
 
 2. Read: 
 * GET: Get All Posts by Subreadit
-* Route: /api/sub/:subId/posts
+* Route: /api/posts
 
 3. Read: 
 * GET: Get Post Details
-* Route: /api/sub/:subId/posts
+* Route: /api/posts/:postId
 
 4. Update:
 * PUT: Edit a Post
-* Route: /api/sub/:subId/posts
+* Route: /api/posts/:postId
 
 5. Delete:
 * DELETE: Delete a Post
-* Route: /api/sub/:subId/posts
+* Route: /api/posts/:postId
 
 
 ## Feature 2: Comments
 
 1. Create:
 * POST: Request Membership to a Group
-* Route: /api/sub/:subId/posts
+* Route: /api/comments
 
 2. Read: 
 * GET: Get All Posts by Subreadit
-* Route: /api/sub/:subId/posts
+* Route: /api/comments
 
 3. Update:
 * PUT: Edit a Post
-* Route: /api/sub/:subId/posts
+* Route: /api/comments/:commentId
 
 4. Delete:
 * DELETE: Delete a Post
-* Route: /api/sub/:subId/posts
+* Route: /api/comment/:commentId

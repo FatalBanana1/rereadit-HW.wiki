@@ -50,16 +50,16 @@ Feature document outlining Rereadit features. (**Completed)
 
 1. Create:
 * POST: Request Membership to a Group
-* Route: /api/comments
+* Route: /api/posts/:postId/comments
 
 2. Read: 
 * GET: Get All Posts by Subreadit
-* Route: /api/comments
+* Route: /api/posts/:postId/comments
 
 3. Update:
 * PUT: Edit a Post
-* Route: /api/comments/:commentId
+* Route: /api/posts/:postId/comments
 
 4. Delete:
 * DELETE: Delete a Post
-* Route: /api/comments/:commentId
+* Route: /api/posts/:postId/comments

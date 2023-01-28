@@ -1,3 +1,3 @@
 Database Schema Image:
 
-![Database Schema Image](https://i.ibb.co/nkKzbnB/Rereadit-Schema.png)
+![Database Schema Image](https://i.ibb.co/cDSz3Xz/rereadit-schema.png)

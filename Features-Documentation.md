@@ -22,18 +22,22 @@ Feature document outlining Rereadit features. (**Completed)
 ## Feature 2: Posts
 
 1. Create:
-* POST: Request Membership to a Group
+* POST: Create a Post
 * Route: /api/sub/:subId/posts
 
 2. Read: 
 * GET: Get All Posts by Subreadit
 * Route: /api/sub/:subId/posts
 
-3. Update:
+3. Read: 
+* GET: Get Post Details
+* Route: /api/sub/:subId/posts
+
+4. Update:
 * PUT: Edit a Post
 * Route: /api/sub/:subId/posts
 
-4. Delete:
+5. Delete:
 * DELETE: Delete a Post
 * Route: /api/sub/:subId/posts
 

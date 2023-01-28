@@ -2,15 +2,15 @@ Feature document outlining Rereadit features. (**Completed)
 
 ## Feature 1: Subreadits
 
-1. Create:
+1. ** Create:
 * POST: Create a Subreadit
 * Route: /api/sub
 
-2. Read: 
+2. ** Read: 
 * GET: Get All Subreadits
 * Route: /api/sub
 
-3. Read 2: 
+3. ** Read 2: 
 * GET: Get Subreadit Details
 * Route: /api/sub/:subId
 

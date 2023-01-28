@@ -62,4 +62,4 @@ Feature document outlining Rereadit features. (**Completed)
 
 4. Delete:
 * DELETE: Delete a Post
-* Route: /api/comment/:commentId
+* Route: /api/comments/:commentId

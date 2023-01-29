@@ -14,11 +14,11 @@ Feature document outlining Rereadit features. (**Completed)
 * GET: Get Subreadit Details
 * Route: /api/sub/:subId
 
-4. Update:
+4. ** Update:
 * PUT: Edit a Subreadit
 * Route: /api/sub/:subId
 
-5. Delete:
+5. ** Delete:
 * DELETE: Delete a Subreadit
 * Route: /api/sub/:subId
 

@@ -46,7 +46,7 @@ Feature document outlining Rereadit features. (**Completed)
 * Route: /api/posts/:postId
 
 
-## Feature 2: Comments
+## Feature 3: Comments
 
 1. Create:
 * POST: Create a Comment
@@ -63,3 +63,6 @@ Feature document outlining Rereadit features. (**Completed)
 4. Delete:
 * DELETE: Delete a Comment
 * Route: /api/posts/:postId/comments
+
+## Feature 4: Users
+

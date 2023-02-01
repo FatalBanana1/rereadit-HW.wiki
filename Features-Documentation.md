@@ -29,11 +29,11 @@ Feature document outlining Rereadit features. (**Completed)
 * POST: Create a Post
 * Route: /api/sub/:subId/posts
 
-2. Read: 
+2. ** Read: 
 * GET: Get All Posts by Subreadit
 * Route: /api/sub/:subid/posts
 
-3. Read 2: 
+3. ** Read 2: 
 * GET: Get Post Details
 * Route: /api/posts/:postId
 
@@ -52,7 +52,7 @@ Feature document outlining Rereadit features. (**Completed)
 * POST: Create a Comment
 * Route: /api/posts/:postId/comments
 
-2. Read: 
+2. ** Read: 
 * GET: Get All Comments by Post
 * Route: /api/posts/:postId/comments
 
